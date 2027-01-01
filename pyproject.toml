@@ -26,15 +26,15 @@ Issues = "https://github.com/agent-engineering-studio/package-name/issues"
 Changelog = "https://github.com/agent-engineering-studio/package-name/blob/main/CHANGELOG.md"
 
 [build-system]
-requires = ["uv_build>=0.13.6,<0.14"]
+requires = ["uv_build>=0.14.0,<0.15"]
 build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
-    "mypy>=1.13",
+    "mypy>=2.5.0",
     "pytest>=8.3",
     "pytest-cov>=6.0",
-    "ruff>=0.8",
+    "ruff>=0.17.8",
 ]
 
 [tool.ruff]
